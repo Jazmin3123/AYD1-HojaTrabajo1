@@ -7,7 +7,7 @@ app = Flask(__name__)
 def mostrar_favorito():
     return jsonify({
         "nombre": "Jazmin Lopez",
-        "cancion": "Without You"
+        "album": "AVICI (01)"
     })
 
 if __name__ == "__main__":
